@@ -1,5 +1,5 @@
 {
-  "updated_at": 1797965005,
+  "updated_at": 1797965506,
   "config": {
     "channel_url": "https:\/\/t.me\/jihad_x_leaker",
     "channel_handle": "@jihad_x_leaker",
@@ -10,15 +10,15 @@
     "maintenance_msg": "Maintenance active."
   },
   "broadcast": {
-    "id": "bc_1797964969475",
+    "id": "bc_1797965506504",
     "active": true,
     "title": "hi",
     "message": "hi",
-    "type": "ALERT",
+    "type": "INFO",
     "mode": "BANNER",
     "btn_text": "",
     "btn_url": "",
-    "created_at": 1797964969
+    "created_at": 1797965506
   },
   "regions": {
     "BD": 100
