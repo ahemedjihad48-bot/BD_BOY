@@ -1,5 +1,5 @@
 {
-  "updated_at": 1797964969,
+  "updated_at": 1797964990,
   "config": {
     "channel_url": "https:\/\/t.me\/jihad_x_leaker",
     "channel_handle": "@jihad_x_leaker",
@@ -20,5 +20,7 @@
     "btn_url": "",
     "created_at": 1797964969
   },
-  "regions": {}
+  "regions": {
+    "BD": 100
+  }
 }
