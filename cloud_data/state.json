@@ -1,26 +1,27 @@
 {
-  "updated_at": 1797965506,
+  "updated_at": 1798028390,
   "config": {
     "channel_url": "https:\/\/t.me\/jihad_x_leaker",
     "channel_handle": "@jihad_x_leaker",
     "max_visits": 100000,
     "default_delay": 0.3499999940395355,
     "default_concurrency": 120,
+    "cooldown_minutes": 60,
+    "allow_user_accounts": true,
+    "user_own_bypass_cooldown": true,
     "maintenance": false,
     "maintenance_msg": "Maintenance active."
   },
   "broadcast": {
-    "id": "bc_1797965506504",
-    "active": true,
-    "title": "hi",
-    "message": "hi",
+    "id": "bc_clear_1798028390520",
+    "active": false,
+    "title": "",
+    "message": "",
     "type": "INFO",
     "mode": "BANNER",
     "btn_text": "",
     "btn_url": "",
-    "created_at": 1797965506
+    "created_at": 0
   },
-  "regions": {
-    "BD": 100
-  }
+  "regions": {}
 }
